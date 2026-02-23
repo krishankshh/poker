@@ -1,0 +1,9 @@
+export const ACTIONS = {
+  ADD_PLAYER: 'ADD_PLAYER',
+  ADD_BUY_IN: 'ADD_BUY_IN',
+  RETURN_CHIPS: 'RETURN_CHIPS',
+  UNDO_LAST_TRANSACTION: 'UNDO_LAST_TRANSACTION',
+  RESET_GAME: 'RESET_GAME',
+};
+
+export const STORAGE_KEY = 'poker_bank_manager_state';
